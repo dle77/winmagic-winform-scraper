@@ -1,0 +1,296 @@
+{
+  "File": [
+    {
+      "index": 0,
+      "name": "New tab",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 1,
+      "name": "New window",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 2,
+      "name": "New Markdown tab",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 3,
+      "name": "Open",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 4,
+      "name": "Recent",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 5,
+      "name": "Save",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 6,
+      "name": "Save as",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 7,
+      "name": "Save all",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 8,
+      "name": "Page setup",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 9,
+      "name": "Print",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 10,
+      "name": "Close tab",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 11,
+      "name": "Close window",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 12,
+      "name": "Exit",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    }
+  ],
+  "Edit": [
+    {
+      "index": 0,
+      "name": "Undo",
+      "enabled": false,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 1,
+      "name": "Cut",
+      "enabled": false,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 2,
+      "name": "Copy",
+      "enabled": false,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 3,
+      "name": "Paste",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 4,
+      "name": "Delete",
+      "enabled": false,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 5,
+      "name": "Clear formatting",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 6,
+      "name": "Search with Bing",
+      "enabled": false,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 7,
+      "name": "Find",
+      "enabled": false,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 8,
+      "name": "Find next",
+      "enabled": false,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 9,
+      "name": "Find previous",
+      "enabled": false,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 10,
+      "name": "Replace",
+      "enabled": false,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 11,
+      "name": "Go to",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 12,
+      "name": "Select all",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 13,
+      "name": "Time/Date",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 14,
+      "name": "Font",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    }
+  ],
+  "View": [
+    {
+      "index": 0,
+      "name": "Zoom",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 1,
+      "name": "Status bar",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 2,
+      "name": "Word wrap",
+      "enabled": true,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    },
+    {
+      "index": 3,
+      "name": "Markdown",
+      "enabled": false,
+      "automation_id": "",
+      "control_type": "MenuItem",
+      "is_separator": false,
+      "has_submenu": true
+    }
+  ]
+}
